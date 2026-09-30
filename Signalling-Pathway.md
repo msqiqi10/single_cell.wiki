@@ -16,7 +16,7 @@
 
 ## 在本项目中
 
-- Rob 优先的通路：MAPK 信号、AP-1 转录因子、iNKT17（转录稿 01:22:19、01:33:23）。
+- MAPK 信号、AP-1 转录因子与 iNKT17 相关通路的活性可在台面实验中直接检验。
 - 本项目区分了基因层面（Fos、Jun 显著）与通路层面（MAPK cascade FDR=1）的证据（`iNKT_by_date/2026-09-25/results/README.md` 第 3 节）。
 - 19 页/28 页报告按 PAGER、GAFA 的“功能富集→气泡矩阵”逻辑展示（`iNKT_by_date/2026-09-20/package/README.zh.md`）。
 

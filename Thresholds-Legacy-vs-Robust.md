@@ -1,4 +1,4 @@
-# 两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）
+# 两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）
 
 > legacy = 名义 p≤0.05 且 FC≥1.5；robust = FDR≤0.05 且 |log2FC|≥0.25。两套同时改变校正和效应门槛，不能称“更严/更松”。
 
@@ -16,7 +16,7 @@
 
 ## 在本项目中
 
-- 输入数（T2-up）：legacy 规则骨髓 C0 166、脾脏 C5-1 286、胸腺 C6 188；robust 规则 274、42、140（`iNKT_by_date/2026-09-25/notes/2026-09-24_Rob_Yue会议意见与下一步.md` 第 3 节；`iNKT_by_date/2026-09-25/results/README.md` 第 2 节）。
+- 输入数（T2-up）：legacy 规则骨髓 C0 166、脾脏 C5-1 286、胸腺 C6 188；robust 规则 274、42、140（`iNKT_by_date/2026-09-25/results/README.md` 第 2 节）。
 - 旧规则下 Top 10 图只覆盖 22、24、16 个不同基因；旧六个方向的全库 KEGG ORA 均无 FDR≤0.05（同 README）。
 - KEGG MAPK：paper 规则约 0.078，robust 规则约 0.627（同上）。
 - 37 页版第 23–25 页为 “Paper pathways”，第 26–28 页为 “Current top pathways”（`iNKT_by_date/2026-09-20/package/slides.json`）。

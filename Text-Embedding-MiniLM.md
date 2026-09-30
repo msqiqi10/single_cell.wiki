@@ -19,11 +19,11 @@
 
 - 模型在本地运行，公开 GO 定义，没有上传研究数据（`iNKT_by_date/2026-09-25/results/fusion_manifest.json` `semantic_model.purpose`）。
 - 嵌入文件：`iNKT_by_date/2026-09-25/results/network/semantic_embeddings.npz`。
-- 09-30 脚本对 KEGG 术语只用名称作嵌入文本，对 GO 用“名称+定义”（`iNKT_by_date/2026-09-30/code/02_network.py` 中 `semtext`）。
+- 混合网络脚本对 KEGG 术语只用名称作嵌入文本，对 GO 用“名称+定义”（`iNKT_by_date/2026-09-30/code/02_network.py` 中 `semtext`）。
 
 ## 相关概念
 
-- [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]] — GOLDEN 是 Yue 团队的“功能条目语义 + 关系图”聚类方法；本项目做的是小鼠 GO 本地适配版。
+- [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]] — GOLDEN 是“功能条目语义 + 关系图”聚类方法；本项目做的是小鼠 GO 本地适配版。
 - [[图神经网络与 GraphSAGE（Graph Neural Network, GraphSAGE）|GraphSAGE-and-GNN]] — GNN 让每个节点通过聚合邻居特征来更新自己的向量；GraphSAGE 是常用实现。
 - [[基线：共同邻居与 Adamic-Adar（Baselines: Common Neighbours, Adamic-Adar）|Baselines-Common-Neighbours-Adamic-Adar]] — 不用任何学习，仅按“共享多少邻居”就能预测两节点是否相连。
 - [[术语网络（Term Network: nodes = terms, edges = shared genes）|Term-Network]] — 把每个显著 GO 术语当作节点，术语之间共享的基因当作边，得到一张功能关系图。

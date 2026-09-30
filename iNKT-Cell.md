@@ -4,11 +4,11 @@
 
 ## 定义
 
-不变自然杀伤 T 细胞（invariant natural killer T cell, iNKT cell）是一类 T 细胞，用近乎固定的 TCR 识别脂类抗原（由 CD1d 呈递），活化后迅速分泌 IFN-γ、IL-4、IL-17 等细胞因子，桥接先天与适应性免疫。（背景知识。）
+不变自然杀伤 T 细胞（invariant natural killer T cell, iNKT cell）是一类 T 细胞，用近乎固定的 TCR 识别脂类抗原（由 CD1d 呈递），活化后迅速分泌 IFN-γ、IL-4、IL-17 等细胞因子，桥接先天与适应性免疫。
 
 ## CS 类比
 
-iNKT ≈ 一个“多态接口”对象：同一个不变签名，运行时可以表现为三种不同的子类（iNKT1/2/17）。
+iNKT ≈ 一个“多态接口”对象：同一个不变签名，运行时可以表现为三种不同的子类（iNKT1、iNKT2、iNKT17）。
 
 ## 常见误读与注意
 
@@ -17,7 +17,7 @@ iNKT ≈ 一个“多态接口”对象：同一个不变签名，运行时可�
 ## 在本项目中
 
 - 数据：6 个样本标签共 15,532 个 iNKT 细胞（`docs/audits/inkt_pipeline_stage_by_stage_walkthrough.md`）。
-- 12 套 signature（文献、in-house、Wang 2022 各含 iNKT1/2/17，加 Circulatory、Direct TCR activation、Residency）：同上 6.2 节。
+- 12 套 signature（文献、in-house、Wang 2022 各含 iNKT1、iNKT2、iNKT17，加 Circulatory、Direct TCR activation、Residency）：同上 6.2 节。
 - 研究问题：肿瘤 T2 条件是否改变骨髓、脾、胸腺中的 iNKT 细胞（`iNKT_by_date/2026-09-25/README.md`）。
 
 ## 相关概念

@@ -4,7 +4,7 @@
 
 ## 定义
 
-Yue 在 9/29 要求：每个 PAG 里有多少基因、哪些与 DE 重叠、每个基因被注释多少次（共享 vs 特异）。09-30 的 drill-down 复用已有 ORA 和网络（未重算 ORA/GNN，无新数据，仅 CPU），钻取 7 个对象：KEGG MAPK、IL-17、TCR、Th17、TNF，GO:0035976 AP-1 复合体，以及版本 (b) GNN+语义 G01（氧化磷酸化）作为“能量”对照。
+基因层面要回答：每个 PAG 里有多少基因、哪些与 DE 重叠、每个基因被注释多少次（共享 vs 特异）。本页的 drill-down 复用已有 ORA 和网络（未重算 ORA/GNN，无新数据，仅 CPU），钻取 7 个对象：KEGG MAPK、IL-17、TCR、Th17、TNF，GO:0035976 AP-1 复合体，以及版本 (b) GNN+语义 G01（氧化磷酸化）作为“能量”对照。
 
 - **成员**：冻结注释的全部基因（KEGG 用冻结 gmt；GO 用冻结 GAF 加 is_a/part_of 传播），包括未检测到的基因。能量模块的成员 = 在 G01 的 15 个词条中出现≥3 次的基因，共 181 个（并集 773 个含疾病类词条，过宽）。
 - **“检出”** = 出现在 DE 表（10,670 个基因）。DEG 判定用 6 个关键比较：BM C0、Spleen C3、BM C4、BM C5-2、Spleen C5-2、Thymus C6。
@@ -25,7 +25,7 @@ Yue 在 9/29 要求：每个 PAG 里有多少基因、哪些与 DE 重叠、每�
 ## 在本项目中
 
 - `iNKT_by_date/2026-09-30/drilldown/tables/pathway_gene_membership.csv`：每基因是否检出、6 个比较的 log2FC/FDR/DEG、注释频次、shared/specific。
-- `iNKT_by_date/2026-09-30/drilldown/tables/pathway_drill_summary.csv`：每个对象的成员数/检出数/DEG 数（KEGG MAPK 294/166/23；IL-17 91/54/13；TCR 101/92/11；Th17 102/81/6；TNF 110/79/14；AP-1 6/6/5；能量 181/154/39，其中 DEG 数为任一关键比较）。
+- `iNKT_by_date/2026-09-30/drilldown/tables/pathway_drill_summary.csv`：每个对象的成员数/检出数/DEG 数（KEGG MAPK 294 / 166 / 23；IL-17 91 / 54 / 13；TCR 101 / 92 / 11；Th17 102 / 81 / 6；TNF 110 / 79 / 14；AP-1 6 / 6 / 5；能量 181 / 154 / 39，其中 DEG 数为任一关键比较）。
 - `iNKT_by_date/2026-09-30/drilldown/tables/anchor_bridge_genes.csv` 与 `iNKT_by_date/2026-09-30/drilldown/tables/bridge_candidate_genes.csv`。
 - 静态图：`iNKT_by_date/2026-09-30/drilldown/figures/gene_network_*.png`（每个通路一幅，BM C0 与 Spleen C3 双面板，DEG 红框加星，未检出灰色空心）。
 - 交互版：[[交互式网络浏览器（Pathway Network Explorer HTML）|Pathway-Network-Explorer-HTML]] 的“基因网络”标签页。
@@ -36,6 +36,6 @@ Yue 在 9/29 要求：每个 PAG 里有多少基因、哪些与 DE 重叠、每�
 - [[桥接基因（Bridge Genes: Fos, Jun）|Bridge-Genes]] — 钻取的核心结论。
 - [[锚点节点（Anchor Nodes）|Anchor-Nodes]] — 钻取对象大多是锚点。
 - [[交互式网络浏览器（Pathway Network Explorer HTML）|Pathway-Network-Explorer-HTML]] — 可点击版本。
-- [[PAG、super-PAG 与 m-type 关系（PAGER Terms: PAG, super-PAG, m-type）|PAG-Super-PAG-and-m-type]] — Yue 所说的 PAG 及其基因。
+- [[PAG、super-PAG 与 m-type 关系（PAGER Terms: PAG, super-PAG, m-type）|PAG-Super-PAG-and-m-type]] — PAG 及其基因。
 - [[候选基因被 GO 覆盖了多少（Candidate Coverage by GO）|Candidate-Coverage-by-GO]] — 与“检出/被覆盖”相关的另一个问题。
 - [[术语网络（Term Network: nodes = terms, edges = shared genes）|Term-Network]] — 术语层面的网络；这里下钻到基因。

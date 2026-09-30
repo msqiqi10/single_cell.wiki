@@ -1,6 +1,6 @@
 # 干扰素反应（Interferon Response）
 
-> 干扰素是抗病毒/炎症信号；Rob 用它解释为什么 “measles” 会出现在结果里。
+> 干扰素是抗病毒/炎症信号；这类基因集会使 “measles” 出现在结果里。
 
 ## 定义
 
@@ -13,11 +13,11 @@ IFN 反应 ≈ 收到“全局告警”后，全网节点一起进入防御模�
 ## 常见误读与注意
 
 - 数据库里的 “Measles” 通路命中的是干扰素/炎症相关基因，不是麻疹病毒感染。
-- 就项目实际数据而言，“measles” 行 driver 是 Fos、Hspa1a、Hspa1b、Hspa2、Jun、Tlr7；Rob 讲的 STAT1/interferon 是免疫含义的解释，不是该行读出的基因（`iNKT_by_date/2026-09-25/notes/2026-09-24_Rob_Yue会议意见与下一步.md` 第 4 节）。
+- 就项目实际数据而言，“measles” 行 driver 是 Fos、Hspa1a、Hspa1b、Jun、Tlr7、Tnfaip3；STAT1/interferon 是这类基因集的免疫含义，不是该行读出的基因（骨髓 C0，`iNKT_by_date/2026-09-25/results/existing_evidence/legacy_robust_pathway_audit.csv`）。
 
 ## 在本项目中
 
-- Rob 的解释：Ifng 和 Tbx21 高表达使 “measles” 出现在某些簇（转录稿 01:26:35–01:28:20）。
+- Ifng 和 Tbx21 的高表达可使 “measles” 这类条目出现在某些簇。
 - 细胞元数据中含 `NK_type_I_IFN` 参考状态分数：`iNKT_by_date/2026-09-19/results/tables/cell_metadata_scores.csv.gz`。
 - 参考状态覆盖不足，不能强制五分类（`docs/audits/inkt_history_and_supervisor_requirements_20260915.md` 阶段 7）。
 

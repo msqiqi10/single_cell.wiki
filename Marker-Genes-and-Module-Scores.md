@@ -20,7 +20,7 @@
 - 簇 marker：每簇 vs rest，Wilcoxon，仅 3,000 HVG，BH，保存 top 100（同上 6.1）。
 - 12 套 signature 覆盖度、评分公式、bootstrap 判定规则（同上 6.2–6.4）；c5 → iNKT17-enriched，但保守表述为 mixed iNKT2/iNKT17。
 - PAGER 模块：`PAGER_core`（Prf1/Gzma/Gzmb）与 `PAGER_E1`（加 Ctla2a）；`iNKT_by_date/2026-09-19/notes/method_adaptation.md`。
-- 9/24 会议：ZERU 说明 score 是相对背景的表达，不是身份概率（转录稿 00:41:16）。
+- score 是相对背景的表达，不是身份概率。
 
 ## 相关概念
 

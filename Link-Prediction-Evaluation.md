@@ -18,11 +18,11 @@
 
 - 每次 57 条测试正边 + 57 条负边；GNN AUC 0.982–0.993，语义余弦 0.894–0.916，训练图上的共同邻居 0.960–0.968（`iNKT_by_date/2026-09-25/results/network_validation.json`；`iNKT_by_date/2026-09-25/results/network/gnn_baseline_comparison.csv`）。
 - `external_validation: false`、“not biological validation or a method benchmark”（同 network_validation.json）。
-- 09-30：测试边只有 23+23（全部）/15+15（排除版），AUC 波动更大（`iNKT_by_date/2026-09-30/results/tables/gnn_vs_baselines_all.csv`）。
+- 混合 GO/KEGG 网络：测试边只有 23+23（全部）/15+15（排除版），AUC 波动更大（`iNKT_by_date/2026-09-30/results/tables/gnn_vs_baselines_all.csv`）。
 
 ## 相关概念
 
 - [[曲线下面积（Area Under the ROC Curve, AUC）|AUC]] — AUC 衡量分类器把正样本排在负样本前的概率：0.5 = 随机，1 = 完美。
 - [[基线：共同邻居与 Adamic-Adar（Baselines: Common Neighbours, Adamic-Adar）|Baselines-Common-Neighbours-Adamic-Adar]] — 不用任何学习，仅按“共享多少邻居”就能预测两节点是否相连。
 - [[图神经网络与 GraphSAGE（Graph Neural Network, GraphSAGE）|GraphSAGE-and-GNN]] — GNN 让每个节点通过聚合邻居特征来更新自己的向量；GraphSAGE 是常用实现。
-- [[为什么在 97 节点图上 GNN 增益有限（Why GNN Adds Little on a 97-node Graph）|Why-GNN-Adds-Little]] — 在很小、由共享基因直接定义边的图上，简单基线已经很强，GNN 只多出 0.02–0.03 AUC，且测试集只有 57 对——这是解读，不是文件里的结论。
+- [[为什么在 97 节点图上 GNN 增益有限（Why GNN Adds Little on a 97-node Graph）|Why-GNN-Adds-Little]] — 在很小、由共享基因直接定义边的图上，简单基线已经很强，GNN 只多出 0.02–0.03 AUC，且测试集只有 57 对——这是一种解释，并非直接测得的结果。

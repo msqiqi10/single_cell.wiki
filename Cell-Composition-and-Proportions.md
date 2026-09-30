@@ -13,14 +13,14 @@
 ## 常见误读与注意
 
 - 单细胞捕获比例不是组织里的绝对数量；没有动物层面的误差棒或显著性。
-- 不是都以 50% 为基线：T2 总体占比约 45%（转录稿 00:43:57），骨髓和脾脏基线不同。
+- 不是都以 50% 为基线：骨髓和脾脏的基线不同。
 
 ## 在本项目中
 
 - 比例图 37 页版第 8–10 页（`iNKT_by_date/2026-09-20/package/slides.json`）；R12：27 个组织×簇核对（`docs/audits/inkt_history_and_supervisor_requirements_20260915.md`）。
-- C5-1 在脾脏：Ctrl 239/3,422（7.0%）→ T2 345/3,371（10.2%），簇内 T2 占比 59.1%（我们对 `iNKT_by_date/2026-09-19/results/tables/cell_metadata_scores.csv.gz` 计数得到）。
+- C5-1 在脾脏：Ctrl 239 / 3,422（7.0%）→ T2 345 / 3,371（10.2%），簇内 T2 占比 59.1%（我们对 `iNKT_by_date/2026-09-19/results/tables/cell_metadata_scores.csv.gz` 计数得到）。
 - 骨髓 C3：Ctrl 236 → T2 115（T2 占比 32.8%，同上计数）。
-- 9/24 会议：ZERU 指出 C5-1 在 T2 脾脏细胞中占更大份额（转录稿 00:44:36）。
+- 脾脏 C5-1 在 T2 细胞中占更大份额（239 / 3,422 → 345 / 3,371，见 `iNKT_by_date/2026-09-19/results/tables/cell_metadata_scores.csv.gz` 的计数）。
 
 ## 相关概念
 

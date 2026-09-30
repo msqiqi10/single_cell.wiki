@@ -18,7 +18,6 @@
 ## 在本项目中
 
 - 37 页版第 22 页 “D Differential expression: Control vs. Tumor”：四个面板（C0/BM、C6/Thy、C5-1/Spl、C5-2/BM），沿用 Blood Fig. 3D 的轴与蓝/红方向；着色规则 基因 BH FDR≤0.05 且 |log2FC|≥0.25，竖线阈值 ±0.25；公共轴 |log2FC|≤5，−log10(P) 截顶到 100，未截顶的值另有导出（`iNKT_by_date/2026-09-20/package/slides.json`；`iNKT_by_date/2026-09-20/package/notes/presenter_guide.zh.md` 第 10 节）。
-- 9/1 会议讨论了火山图轴与点的含义（同上 阶段 6）。
 
 ## 相关概念
 

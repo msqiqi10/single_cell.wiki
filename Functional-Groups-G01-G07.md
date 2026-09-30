@@ -4,7 +4,7 @@
 
 ## 定义
 
-功能组（G01–G07）是对 97 个 GO BP 节点的探索性聚类（融合 MiniLM 语义与 GraphSAGE 表示，k=7）。它们是“功能条目的分组”，不是细胞亚型。下表的含义取自 09-25 报告的解释，节点数按 `annotated_nodes.csv` 统计。
+功能组（G01–G07）是对 97 个 GO BP 节点的探索性聚类（融合 MiniLM 语义与 GraphSAGE 表示，k=7）。它们是“功能条目的分组”，不是细胞亚型。下表的含义取自 GO BP 网络分组的解释，节点数按 `annotated_nodes.csv` 统计。
 
 ## CS 类比
 
@@ -12,7 +12,7 @@
 
 ## 常见误读与注意
 
-- 组名是我们为讨论起的“便于讨论的解释”，边界为 09-25 README 明列。
+- 组名是我们为讨论起的“便于讨论的解释”，边界在 README 中明列。
 - 名称如“肌肉/突触”不能当作细胞身份或新功能。
 
 ## 在本项目中
@@ -29,8 +29,8 @@
 | G07 | 4 | 离子/质子跨膜运输 | driver 包括线粒体/ATP 相关基因 |
 
 - 节点数来自 `iNKT_by_date/2026-09-25/results/network/annotated_nodes.csv`（`gnn_module` 列）。
-- 骨髓 C0 的 52 个显著 BP 条目落在 G03/G04/G05/G06，分别涉及 12/36/18/34 个 driver（重叠，合并仍只有 66 个不同基因）（`iNKT_by_date/2026-09-25/results/README.md` 第 5 节）。
-- 9/29：Yue 认为 G04–G06 至少给出“不只是 G01 应激”的额外信息，而核糖体/应激相关组是已知的、不新颖；他希望进一步用 GO MF 和 KEGG 再做（`/Users/zeruzhang/Downloads/Zoom会议/Zongliang Yue's Personal Meeting Room 2026-09-29 16:02(GMT-5:00).txt` 约 16:39:06–16:40:56；ASR 文本，G 编号为推测）。
+- 骨髓 C0 的 52 个显著 BP 条目落在 G03/G04/G05/G06，分别涉及 12 / 36 / 18 / 34 个 driver（重叠，合并仍只有 66 个不同基因）（`iNKT_by_date/2026-09-25/results/README.md` 第 5 节）。
+- G04–G06 给出“不只是 G01 应激”的额外信息；核糖体/应激相关组是已知现象、不新颖，因此在 GO BP 之外再用 GO MF 和 KEGG 构建网络（[[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]]）。
 - 图：`iNKT_by_date/2026-09-25/results/figures/02_function_groups_by_cluster.png`；追溯链：`iNKT_by_date/2026-09-25/results/tables/module_gene_evidence.csv.gz`。
 - 注意：`annotated_nodes.csv` 里还有一套 GOLDEN 语义+邻接融合分组（F01/F02，k=2），与这里的 G01–G07（GNN 融合）是不同方法的输出。
 

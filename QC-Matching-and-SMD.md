@@ -17,8 +17,8 @@ QC 匹配（QC matching）在每个组织×簇内，按 total_counts、检出基
 
 ## 在本项目中
 
-- 9/25：20 个固定种子（0–19），骨髓 C0 每条件保留 1,742 个细胞，最大 QC SMD≈0.057；脾脏 C3 每条件 2,061 个，最大≈0.070（`iNKT_by_date/2026-09-25/results/README.md` 第 3 节；`iNKT_by_date/2026-09-25/results/sensitivity_manifest.json`）。
-- 9/19：五次 QC 匹配；骨髓 C4 5/5 同向、脾脏 C3 5/5 同向（`iNKT_by_date/2026-09-19/README.md`）。
+- 20 个固定种子（0–19），骨髓 C0 每条件保留 1,742 个细胞，最大 QC SMD≈0.057；脾脏 C3 每条件 2,061 个，最大≈0.070（`iNKT_by_date/2026-09-25/results/README.md` 第 3 节；`iNKT_by_date/2026-09-25/results/sensitivity_manifest.json`）。
+- 五次 QC 匹配；骨髓 C4 5 / 5 同向、脾脏 C3 5 / 5 同向（`iNKT_by_date/2026-09-19/README.md`）。
 - SMD 的计算代码：`iNKT_by_date/2026-09-25/code_local/targeted_sensitivity.py`。
 
 ## 相关概念

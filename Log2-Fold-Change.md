@@ -19,11 +19,11 @@
 
 - DE 里正 logFC = T2 上调（`docs/audits/inkt_pipeline_stage_by_stage_walkthrough.md` 8.2）。
 - 描述性 marker log2FC = log2((T2 均值+0.001)/(Ctrl 均值+0.001))，不是 DE 模型估计（同上 Stage 7）。
-- Il1r1 的 fold change 很大但检出比例低，不能替代不确定性检查（`iNKT_by_date/2026-09-25/notes/2026-09-24_Rob_Yue会议意见与下一步.md` 第 4 节）。
+- 骨髓 C0 的 Il1r1 log2FC 高达 21.1，但仅 0.19% 的 T2 细胞检出，FDR 0.175，说明大的 fold change 不能替代对估计误差的检查（`iNKT_by_date/2026-09-25/results/tables/Rob_focus_all_20_comparisons.csv`，unit_id 为 cluster_tissue__C0__bone_marrow）。
 
 ## 相关概念
 
 - [[差异表达（Differential Expression, DE; Wilcoxon）|Differential-Expression]] — DE 逐基因比较两组细胞的表达，本项目用 Wilcoxon 秩和检验比较 T2 与 Ctrl。
-- [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）|Thresholds-Legacy-vs-Robust]] — legacy = 名义 p≤0.05 且 FC≥1.5；robust = FDR≤0.05 且 |log2FC|≥0.25。两套同时改变校正和效应门槛，不能称“更严/更松”。
+- [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）|Thresholds-Legacy-vs-Robust]] — legacy = 名义 p≤0.05 且 FC≥1.5；robust = FDR≤0.05 且 |log2FC|≥0.25。两套同时改变校正和效应门槛，不能称“更严/更松”。
 - [[火山图（Volcano Plot）|Volcano-Plot]] — 火山图以 log2FC 为横轴、−log10 p 为纵轴，同时看效应大小和显著性。
 - [[归一化与 log1p（Normalisation, log1p）|Normalisation-and-log1p]] — 把每个细胞缩放到 1 万计数再取 log(1+x)，消除测序深度差异。

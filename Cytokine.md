@@ -4,7 +4,7 @@
 
 ## 定义
 
-细胞因子（cytokine）是细胞分泌的小蛋白，用来在细胞之间传递信号。IFN-γ（interferon gamma，基因 Ifng）促炎、激活巨噬细胞；IL-4（Il4）偏向抗寄生虫/体液反应；IL-17（Il17a/Il17f）参与黏膜防御和炎症。（背景知识。）
+细胞因子（cytokine）是细胞分泌的小蛋白，用来在细胞之间传递信号。IFN-γ（interferon gamma，基因 Ifng）促炎、激活巨噬细胞；IL-4（Il4）偏向抗寄生虫/体液反应；IL-17（Il17a/Il17f）参与黏膜防御和炎症。
 
 ## CS 类比
 
@@ -17,13 +17,13 @@
 ## 在本项目中
 
 - `iNKT_by_date/2026-09-25/results/tables/full_feature_marker_status.csv`：Il17a 保留细胞中 0 个检出，Il17f 2 个。
-- Rob 点名 Il1r1、Il6ra 与 IL-17 相关信号；骨髓 C0 中它们的基因 FDR 分别约 0.175、0.124，未过 0.05（`iNKT_by_date/2026-09-25/notes/2026-09-24_Rob_Yue会议意见与下一步.md` 第 4 节）。
-- IL-17 signaling pathway、Th17 cell differentiation 是 09-30 分析的 anchor KEGG 通路（`iNKT_by_date/2026-09-30/code/common.py`）。
-- 实验读出建议：身份、数量、分泌三者分开（`iNKT_by_date/2026-09-25/results/EXPERIMENT_CANDIDATES.md` B 节）。
+- Il1r1、Il6ra 与 IL-17 相关信号：骨髓 C0 中它们的基因 FDR 分别约 0.175、0.124，未过 0.05（`iNKT_by_date/2026-09-25/results/tables/Rob_focus_all_20_comparisons.csv`，unit_id 为 cluster_tissue__C0__bone_marrow）。
+- IL-17 signaling pathway、Th17 cell differentiation 是混合 GO/KEGG 网络分析的 anchor KEGG 通路（`iNKT_by_date/2026-09-30/code/common.py`）。
+- 细胞因子相关读出可分为身份、数量、分泌三个层面，三者不能互相替代。
 
 ## 相关概念
 
 - [[iNKT 亚型 iNKT1 / iNKT2 / iNKT17 及其标志基因（iNKT Subsets and Markers）|iNKT-Subsets]] — iNKT1：Tbx21/Ifng；iNKT2：Gata3/Il4；iNKT17：Rorc/Il23r/Ccr6/Il17。
-- [[干扰素反应（Interferon Response）|Interferon-Response]] — 干扰素是抗病毒/炎症信号；Rob 用它解释为什么 “measles” 会出现在结果里。
+- [[干扰素反应（Interferon Response）|Interferon-Response]] — 干扰素是抗病毒/炎症信号，这类基因集会使 “measles” 出现在结果里。
 - [[细胞毒性（Cytotoxicity: Perforin, Granzymes）|Cytotoxicity]] — 细胞毒性指杀伤靶细胞的能力，转录层面常用 Prf1/Gzma/Gzmb 三个基因的均值近似。
 - [[基因、mRNA 与蛋白质（Gene / mRNA / Protein, Central Dogma）|Gene-mRNA-Protein]] — 基因是 DNA 上的“函数定义”，mRNA 是一次“调用的输出缓存”，蛋白质是最终干活的“进程”；scRNA-seq 只数 mRNA。

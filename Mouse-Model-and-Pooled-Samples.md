@@ -16,14 +16,13 @@
 
 ## 在本项目中
 
-- Rob 在 9/24 会议确认：“3 animals went into each label”（转录稿 00:37:00–00:37:12）。转录稿 00:36:45 中 ZERU 那句“can now treat these 6 labels as 6 independent animal replicates”疑似 ASR 把 “cannot” 识别成 “can”（推测），以 `iNKT_by_date/2026-09-25/README.md` 的结论为准。
+- 每个标签由 3 只小鼠混合（`iNKT_by_date/2026-09-25/README.md`）。
 - 每个 tissue×condition 只有一个样本 → 没有独立动物重复（`docs/audits/inkt_pipeline_stage_by_stage_walkthrough.md` 开篇）。
 - 样本设计登记表：`iNKT_by_date/2026-09-25/results/existing_evidence/sample_design_registry.csv`。
-- 仍待确认：pool 与动物对应、跨组织是否取自同一批动物、批次、时间点（`iNKT_by_date/2026-09-25/notes/2026-09-24_Rob_Yue会议意见与下一步.md` 第 1 节）。
+- 数据本身没有给出：pool 与动物的对应关系、跨组织是否取自同一批动物、批次与时间点。
 
 ## 相关概念
 
 - [[伪重复与 n=1（Pseudoreplication, Why Cell-level p-values Are Not Animal-level Evidence）|Pseudoreplication-and-n-equals-1]] — 把同一个 pool 里的几千个细胞当作独立重复，会让 p 值虚高；本项目每组只有 n=1 个 pool。
 - [[白血病 CML / AML 与 “T2” 条件（Leukemia, CML, AML and T2）|Leukemia-CML-AML-and-T2]] — T2 = 肿瘤条件；本项目文件没有说明 T2 具体对应哪种白血病，只能说是 tumour。
 - [[批次效应与 Harmony 整合（Batch Effect, Harmony, Integration）|Harmony-and-Batch-Integration]] — 批次效应是技术带来的系统偏差；Harmony 把不同批次的细胞在低维空间“对齐”。
-- [[未决问题与下一步（Open Questions and Next Steps）|Open-Questions-and-Next-Steps]] — 下一步汇总。

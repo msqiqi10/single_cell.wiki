@@ -1,14 +1,14 @@
-# 混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）
+# 混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）
 
-> 把 GO BP、GO MF、KEGG 放进同一张功能网络，再用 12 个锚点节点问“AP-1 / MAPK / IL-17 / TCR / TNF 到底有没有功能联系”；09-30 已完成。
+> 把 GO BP、GO MF、KEGG 放进同一张功能网络，再用 12 个锚点节点问“AP-1 / MAPK / IL-17 / TCR / TNF 到底有没有功能联系”。
 
 ## 定义
 
-按 9/29 会议 Yue 的要求，09-30 分析在同一 ORA 规则下加入 GO MF 与 KEGG_2019_Mouse，与 GO BP 一起建**混合术语网络**（[[术语网络（Term Network: nodes = terms, edges = shared genes）|Term-Network]]）。ORA：基因 BH FDR≤0.05 且 |log2FC|≥0.25，T2-up / Ctrl-up 分开，词条大小 5–500，BH 在“比较×方向×来源”内。节点：q≤0.05 且命中≥3，另加 12 个固定[[锚点节点（Anchor Nodes）|Anchor-Nodes]]；Jaccard≥0.75 的冗余节点合并（锚点不会被并入别人）；边：Jaccard≥0.25 且共享≥3 个基因。分组用五种方法：重叠 Louvain、语义（MiniLM）、GOLDEN 融合（α=0.5）、GNN+语义（GraphSAGE，seed 42/43/44）、GNN 单独。
+本分析在同一 ORA 规则下加入 GO MF 与 KEGG_2019_Mouse，与 GO BP 一起建**混合术语网络**（[[术语网络（Term Network: nodes = terms, edges = shared genes）|Term-Network]]）。ORA：基因 BH FDR≤0.05 且 |log2FC|≥0.25，T2-up / Ctrl-up 分开，词条大小 5–500，BH 在“比较×方向×来源”内。节点：q≤0.05 且命中≥3，另加 12 个固定[[锚点节点（Anchor Nodes）|Anchor-Nodes]]；Jaccard≥0.75 的冗余节点合并（锚点不会被并入别人）；边：Jaccard≥0.25 且共享≥3 个基因。分组用五种方法：重叠 Louvain、语义（MiniLM）、GOLDEN 融合（α=0.5）、GNN+语义（GraphSAGE，seed 42 / 43 / 44）、GNN 单独。
 
 两个版本：
 - (a) 全部基因；
-- (b) **主版本**：query 与背景同时剔除核糖体/线粒体核糖体/线粒体编码/Hsp/Dnaj 基因（正则 `^(Rp[ls]\d|Rplp\d|Rpsa$|Mrp[ls]\d|mt-|Hsp(?!g)|Dnaj)`，242/10,670 个基因；保留 Rps6k* 激酶与 Hspg2）。
+- (b) **主版本**：query 与背景同时剔除核糖体/线粒体核糖体/线粒体编码/Hsp/Dnaj 基因（正则 `^(Rp[ls]\d|Rplp\d|Rpsa$|Mrp[ls]\d|mt-|Hsp(?!g)|Dnaj)`，242 / 10,670 个基因；保留 Rps6k* 激酶与 Hspg2）。
 
 ## CS 类比
 
@@ -55,9 +55,8 @@
 - [[锚点节点（Anchor Nodes）|Anchor-Nodes]] — 为回答“这些通路是否相关”而固定加入的节点，即使不显著也保留。
 - [[桥接基因（Bridge Genes: Fos, Jun）|Bridge-Genes]] — 基因层面的回答：AP-1 与 KEGG 锚点之间唯一有差异表达支持的桥是 Fos + Jun。
 - [[基因层面钻取（Gene-level Drill-down）|Gene-Level-Drilldown]] — 每个通路的成员基因、注释频次、共享 vs 特异基因、共成员边。
-- [[交互式网络浏览器（Pathway Network Explorer HTML）|Pathway-Network-Explorer-HTML]] — 09-30 交付的单文件 HTML：点击高亮邻居、跳转到基因层。
-- [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]] — Yue 团队的“语义 + 关系图”聚类方法；本项目是小鼠 GO 本地适配版。
+- [[交互式网络浏览器（Pathway Network Explorer HTML）|Pathway-Network-Explorer-HTML]] — 单文件 HTML：点击高亮邻居、跳转到基因层。
+- [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]] — “语义 + 关系图”聚类方法；本项目是小鼠 GO 本地适配版。
 - [[图神经网络与 GraphSAGE（Graph Neural Network, GraphSAGE）|GraphSAGE-and-GNN]] — GNN 让每个节点通过聚合邻居特征来更新自己的向量。
 - [[KEGG 通路数据库（KEGG Pathway Database）|KEGG]] — KEGG 是人工整理的通路图集合；条目名常是疾病名。
-- [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]] — Yue 想要的可点击网络；本页 HTML 与 GOLDEN 论文 KG 是两条线。
-- [[未决问题与下一步（Open Questions and Next Steps）|Open-Questions-and-Next-Steps]] — 下一步汇总。
+- [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]] — 可点击的网络；本页 HTML 与 GOLDEN 论文 KG 是两条线。

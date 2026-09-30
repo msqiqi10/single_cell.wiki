@@ -2,13 +2,9 @@
 
 **总览**
 
-- [[项目时间线（Project Timeline, 09-05 … 09-30）|Project-Timeline]]
-- [[人物与各自关心的点（Who Is Who）|Who-is-who]]
 - [[目前的主要发现与证据等级（Key Findings so Far）|Key-Findings]]
-- [[未决问题与下一步（Open Questions and Next Steps）|Open-Questions-and-Next-Steps]]
 - [[概念地图（Concept Map）|Concept-Map]]
 - [[术语索引（Glossary Index）|Glossary-Index]]
-- [[文档之间看起来不一致或需要核对的地方（Document Inconsistencies and Unsure Points）|Document-Inconsistencies]]
 
 **生物学基础（Biology Basics）**
 
@@ -59,7 +55,7 @@
 - [[对数倍数变化（Log2 Fold Change, log2FC）|Log2-Fold-Change]]
 - [[p 值（p-value）|P-value]]
 - [[多重检验、BH 与 FDR / q 值（Multiple Testing, Benjamini-Hochberg, FDR, q-value）|Multiple-Testing-BH-FDR]]
-- [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）|Thresholds-Legacy-vs-Robust]]
+- [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）|Thresholds-Legacy-vs-Robust]]
 - [[火山图（Volcano Plot）|Volcano-Plot]]
 - [[伪重复与 n=1（Pseudoreplication, Why Cell-level p-values Are Not Animal-level Evidence）|Pseudoreplication-and-n-equals-1]]
 - [[QC 匹配与标准化均值差（QC Matching, SMD）|QC-Matching-and-SMD]]
@@ -92,7 +88,7 @@
 - [[功能组 G01–G07 及含义（Functional Groups G01–G07）|Functional-Groups-G01-G07]]
 - [[为什么在 97 节点图上 GNN 增益有限（Why GNN Adds Little on a 97-node Graph）|Why-GNN-Adds-Little]]
 - [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]]
-- [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]]
+- [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]]
 - [[锚点节点（Anchor Nodes）|Anchor-Nodes]]
 - [[桥接基因（Bridge Genes: Fos, Jun）|Bridge-Genes]]
 - [[基因层面钻取（Gene-level Drill-down）|Gene-Level-Drilldown]]

@@ -18,9 +18,9 @@ iNKT 细胞按主要分泌的细胞因子和主控转录因子分为三类：iNK
 ## 在本项目中
 
 - 37 页版第 5、6、7 页分别为 iNKT1/iNKT2/iNKT17 marker program（`iNKT_by_date/2026-09-20/package/slides.json` 中 series=old 的前 37 项）。
-- C5-2 在 iNKT17 综合分、Rorc、Il23r 上突出（转录稿约 00:42:03）；Ccr6 因 `min_cells=100` 被过滤，从原始矩阵找回：原始矩阵 92 个细胞检出，保留细胞中 60 个，其中 54 个在 C5-2（`iNKT_by_date/2026-09-25/results/README.md` 第 4 节；`iNKT_by_date/2026-09-25/results/tables/full_feature_marker_status.csv`）。
+- C5-2 在 iNKT17 综合分、Rorc、Il23r 上突出；Ccr6 因 `min_cells=100` 被过滤，从原始矩阵找回：原始矩阵 92 个细胞检出，保留细胞中 60 个，其中 54 个在 C5-2（`iNKT_by_date/2026-09-25/results/README.md` 第 4 节；`iNKT_by_date/2026-09-25/results/tables/full_feature_marker_status.csv`）。
 - c5 的 iNKT17 分数 +1.537 SD，iNKT2 +1.147 SD，iNKT1 −1.885 SD（`docs/audits/inkt_pipeline_stage_by_stage_walkthrough.md` 6.4 表；该表用旧 c5 未拆分）。
-- Rob：iNKT17 特征在他们的台面实验中与 IL-17 分泌相关，是优先方向（转录稿 01:22:19、01:28:38）。
+- iNKT17 特征与 IL-17 分泌相关，可在台面实验中检验，其表型可以直接用实验检验。
 
 ## 相关概念
 

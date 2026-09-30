@@ -1,10 +1,10 @@
 # 交互式网络浏览器（Pathway Network Explorer HTML）
 
-> 09-30 交付的单文件 HTML：通路网络 + 基因网络，点击高亮邻居，可从通路跳到基因。
+> 单文件 HTML：通路网络 + 基因网络，点击高亮邻居，可从通路跳到基因。
 
 ## 定义
 
-`iNKT_by_date/2026-09-30/drilldown/html/inkt_network_explorer.html` 是回应 Yue 9/29 “点击 highlight 邻居、展开到基因”要求的交互页面，用 vis-network 绘制（库从 CDN `unpkg.com` 加载，**需要联网**）。
+`iNKT_by_date/2026-09-30/drilldown/html/inkt_network_explorer.html` 是实现“点击 highlight 邻居、展开到基因”的交互页面，用 vis-network 绘制（库从 CDN `unpkg.com` 加载，**需要联网**）。
 
 **打开方式**：用浏览器直接打开该 HTML 文件（双击即可，无需服务器）。断网时页面空白，因为图形库没加载。
 
@@ -27,11 +27,11 @@
 ## 在本项目中
 
 - 构建代码：`iNKT_by_date/2026-09-30/drilldown/code/08_html.py`，模板 `iNKT_by_date/2026-09-30/drilldown/code/explorer_template.html`。
-- 数据来源：[[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]] 与 [[基因层面钻取（Gene-level Drill-down）|Gene-Level-Drilldown]] 的表。
+- 数据来源：[[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]] 与 [[基因层面钻取（Gene-level Drill-down）|Gene-Level-Drilldown]] 的表。
 
 ## 相关概念
 
-- [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]] — 通路网络的来源与结论。
+- [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]] — 通路网络的来源与结论。
 - [[基因层面钻取（Gene-level Drill-down）|Gene-Level-Drilldown]] — 基因标签页的数据。
 - [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]] — 另一线：论文补充的 KG。
 - [[术语网络（Term Network: nodes = terms, edges = shared genes）|Term-Network]] — 通路网络的概念基础。

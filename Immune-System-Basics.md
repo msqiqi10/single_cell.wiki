@@ -4,7 +4,7 @@
 
 ## 定义
 
-免疫系统（immune system）负责识别并清除病原体和异常细胞。先天免疫（innate）反应快、识别模式固定（如 NK 细胞）；适应性免疫（adaptive）反应慢、能针对特定抗原学习（如 T、B 细胞）。淋巴细胞（lymphocyte）在骨髓（bone marrow）和胸腺（thymus）产生或成熟，在脾脏（spleen）等外周器官驻留和活化。（以上为通用背景知识。）
+免疫系统（immune system）负责识别并清除病原体和异常细胞。先天免疫（innate）反应快、识别模式固定（如 NK 细胞）；适应性免疫（adaptive）反应慢、能针对特定抗原学习（如 T、B 细胞）。淋巴细胞（lymphocyte）在骨髓（bone marrow）和胸腺（thymus）产生或成熟，在脾脏（spleen）等外周器官驻留和活化。
 
 ## CS 类比
 

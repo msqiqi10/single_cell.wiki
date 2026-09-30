@@ -8,8 +8,8 @@
 
 - **-ln p** — 不同图用了不同的“分数”：旧图 −ln(名义 p)，新 GO 气泡图 −log10(BH q)，GSEA 图用带符号 NES。 → [[图中的富集分数：−ln p 与 −log10 q（Enrichment Scores in Figures）|Enrichment-Scores-in-Figures]]
 - **-log10 p** → [[图中的富集分数：−ln p 与 −log10 q（Enrichment Scores in Figures）|Enrichment-Scores-in-Figures]]
-- **09-30 网络** — 已完成的混合 GO/KEGG 网络 → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]]
-- **0930** — 把 GO BP、GO MF、KEGG 放进同一张功能网络，并用锚点检验通路间联系。 → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]]
+- **GO/KEGG 混合网络** — 混合 GO/KEGG 网络 → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]]
+- **混合网络构建** — 把 GO BP、GO MF、KEGG 放进同一张功能网络，并用锚点检验通路间联系。 → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]]
 - **10x** → [[单细胞 RNA 测序与 10x 矩阵（scRNA-seq, 10x Matrices: barcodes, features）|scRNA-seq-and-10x-Matrices]]
 
 ## A
@@ -21,13 +21,11 @@
 - **adaptive** → [[免疫系统基础（Immune System Basics）|Immune-System-Basics]]
 - **adjusted Rand index** → [[调整兰德指数（Adjusted Rand Index, ARI）|ARI]]
 - **AML** → [[白血病 CML / AML 与 “T2” 条件（Leukemia, CML, AML and T2）|Leukemia-CML-AML-and-T2]]
-- **AML 数据** — Rob 拟分享的急性髓系白血病数据 → [[未决问题与下一步（Open Questions and Next Steps）|Open-Questions-and-Next-Steps]]
 - **animal-level** → [[伪重复与 n=1（Pseudoreplication, Why Cell-level p-values Are Not Animal-level Evidence）|Pseudoreplication-and-n-equals-1]]
 - **AnnData** → [[计数矩阵（Count Matrix, AnnData）|Count-Matrix]]
 - **AP** → [[曲线下面积（Area Under the ROC Curve, AUC）|AUC]]
 - **AP-1** — AP-1 是由 Fos、Jun 家族二聚化形成的转录因子；本项目最扎实的富集结果之一。 → [[AP-1 转录因子复合体（AP-1: Fos/Jun family）|AP-1-Fos-Jun]]
 - **ARI** — ARI 衡量两种分组的一致程度：1 = 完全相同，约 0 = 随机水平。 → [[调整兰德指数（Adjusted Rand Index, ARI）|ARI]]
-- **ASR** — 转录稿的自动语音识别，含误识 → [[文档之间看起来不一致或需要核对的地方（Document Inconsistencies and Unsure Points）|Document-Inconsistencies]]
 - **ATP** → [[线粒体、氧化磷酸化与 ATP（Mitochondria, Oxidative Phosphorylation, ATP: OXPHOS）|Mitochondria-and-OXPHOS]]
 - **AUC** — AUC 衡量分类器把正样本排在负样本前的概率：0.5 = 随机，1 = 完美。 → [[曲线下面积（Area Under the ROC Curve, AUC）|AUC]]
 - **average precision** → [[曲线下面积（Area Under the ROC Curve, AUC）|AUC]]
@@ -47,7 +45,6 @@
 - **biological replicate** → [[小鼠模型与混样（Mouse Model and Pooled Samples）|Mouse-Model-and-Pooled-Samples]]
 - **BM** — 骨髓造血、胸腺培育 T 细胞、脾脏是血液过滤与免疫应答场所；三者是不同的“微环境”。 → [[组织：骨髓、脾脏、胸腺（Bone Marrow, Spleen, Thymus）|Tissues-BM-Spleen-Thymus]]
 - **bone marrow** → [[组织：骨髓、脾脏、胸腺（Bone Marrow, Spleen, Thymus）|Tissues-BM-Spleen-Thymus]]
-- **Box** — Rob 拟用来分享 AML FASTQ 的云盘 → [[未决问题与下一步（Open Questions and Next Steps）|Open-Questions-and-Next-Steps]]
 - **BP** → [[基因本体（Gene Ontology, GO: BP / MF / CC）|Gene-Ontology]]
 
 ## C
@@ -79,7 +76,7 @@
 - **common neighbours** — 不用任何学习，仅按“共享多少邻居”就能预测两节点是否相连。 → [[基线：共同邻居与 Adamic-Adar（Baselines: Common Neighbours, Adamic-Adar）|Baselines-Common-Neighbours-Adamic-Adar]]
 - **composition** — 比例图有两种分母：条件内的簇频率，和簇内的条件占比，不能混读。 → [[细胞组成与比例（Cell Composition, Proportions）|Cell-Composition-and-Proportions]]
 - **count matrix** — 细胞 × 基因的稀疏整数表；本项目主对象是 15,532 × 10,670。 → [[计数矩阵（Count Matrix, AnnData）|Count-Matrix]]
-- **coverage** — Yue 的问题：输入了多少基因，图上只展示了多少，还有多少没被任何显著条目覆盖？ → [[候选基因被 GO 覆盖了多少（Candidate Coverage by GO）|Candidate-Coverage-by-GO]]
+- **coverage** — 输入了多少基因，图上只展示了多少，还有多少没被任何显著条目覆盖？ → [[候选基因被 GO 覆盖了多少（Candidate Coverage by GO）|Candidate-Coverage-by-GO]]
 - **Ctla2a** → [[细胞毒性（Cytotoxicity: Perforin, Granzymes）|Cytotoxicity]]
 - **Ctrl** — 对照组（control）；与 T2 比较 → [[白血病 CML / AML 与 “T2” 条件（Leukemia, CML, AML and T2）|Leukemia-CML-AML-and-T2]]
 - **cytokine** — 细胞因子是免疫细胞之间传递指令的分泌蛋白。 → [[细胞因子（Cytokine: IFN-γ, IL-4, IL-17）|Cytokine]]
@@ -144,10 +141,10 @@
 - **gene universe** → [[过滤阈值与 min_cells=100（Filtering Thresholds, why Ccr6 was lost）|Filtering-Thresholds]]
 - **GMT** → [[Enrichr 基因集库（Enrichr Gene-set Libraries, KEGG_2019_Mouse）|Enrichr-Gene-Set-Libraries]]
 - **GNN** — GNN 让每个节点通过聚合邻居特征来更新自己的向量；GraphSAGE 是常用实现。 → [[图神经网络与 GraphSAGE（Graph Neural Network, GraphSAGE）|GraphSAGE-and-GNN]]
-- **GNN gain** — 在很小、由共享基因直接定义边的图上，简单基线已经很强，GNN 只多出 0.02–0.03 AUC，且测试集只有 57 对——这是解读，不是文件里的结论。 → [[为什么在 97 节点图上 GNN 增益有限（Why GNN Adds Little on a 97-node Graph）|Why-GNN-Adds-Little]]
+- **GNN gain** — 在很小、由共享基因直接定义边的图上，简单基线已经很强，GNN 只多出 0.02–0.03 AUC，且测试集只有 57 对——这是一种解释，并非直接测得的结果。 → [[为什么在 97 节点图上 GNN 增益有限（Why GNN Adds Little on a 97-node Graph）|Why-GNN-Adds-Little]]
 - **GNN 增益** → [[为什么在 97 节点图上 GNN 增益有限（Why GNN Adds Little on a 97-node Graph）|Why-GNN-Adds-Little]]
 - **GO** — GO 是一棵（准确说是有向无环图）术语字典，用来给基因标注它参与的过程、分子功能和所在位置。 → [[基因本体（Gene Ontology, GO: BP / MF / CC）|Gene-Ontology]]
-- **GOLDEN** — GOLDEN 是 Yue 团队的“功能条目语义 + 关系图”聚类方法；本项目做的是小鼠 GO 本地适配版。 → [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]]
+- **GOLDEN** — GOLDEN 是“功能条目语义 + 关系图”聚类方法；本项目做的是小鼠 GO 本地适配版。 → [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]]
 - **GOLDEN-GNN** → [[GOLDEN 与融合聚类（GOLDEN, Fusion）|GOLDEN]]
 - **granzyme** → [[细胞毒性（Cytotoxicity: Perforin, Granzymes）|Cytotoxicity]]
 - **graph neural network** → [[图神经网络与 GraphSAGE（Graph Neural Network, GraphSAGE）|GraphSAGE-and-GNN]]
@@ -193,7 +190,7 @@
 - **innate** → [[免疫系统基础（Immune System Basics）|Immune-System-Basics]]
 - **integration** → [[批次效应与 Harmony 整合（Batch Effect, Harmony, Integration）|Harmony-and-Batch-Integration]]
 - **interactive HTML** → [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]]
-- **interferon** — 干扰素是抗病毒/炎症信号；Rob 用它解释为什么 “measles” 会出现在结果里。 → [[干扰素反应（Interferon Response）|Interferon-Response]]
+- **interferon** — 干扰素是抗病毒/炎症信号，这类基因集会使 “measles” 出现在结果里。 → [[干扰素反应（Interferon Response）|Interferon-Response]]
 - **interferon gamma** → [[细胞因子（Cytokine: IFN-γ, IL-4, IL-17）|Cytokine]]
 - **invariant NKT** → [[iNKT 细胞（invariant Natural Killer T cell）|iNKT-Cell]]
 - **is_a** → [[基因本体（Gene Ontology, GO: BP / MF / CC）|Gene-Ontology]]
@@ -212,13 +209,13 @@
 - **KEGG** — KEGG 是人工整理的代谢、信号和疾病通路图集合；条目名常是疾病名。 → [[KEGG 通路数据库（KEGG Pathway Database）|KEGG]]
 - **KEGG 通路** → [[KEGG 通路数据库（KEGG Pathway Database）|KEGG]]
 - **KEGG_2019_Mouse** → [[KEGG 通路数据库（KEGG Pathway Database）|KEGG]]
-- **KG** — Yue 想要的最终交付：可点击的网络，节点大小 = 显著性，颜色 = 功能组，点开能看到基因。 → [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]]
+- **KG** — 呈现形式：可点击的网络，节点大小 = 显著性，颜色 = 功能组，点开能看到基因。 → [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]]
 - **kNN** → [[近邻图（Neighbour Graph, k-NN）|Neighbour-Graph]]
 - **knowledge graph** → [[交互式知识图谱 HTML（Knowledge Graph, KG; interactive HTML）|Knowledge-Graph-HTML]]
 
 ## L
 
-- **legacy** — legacy = 名义 p≤0.05 且 FC≥1.5；robust = FDR≤0.05 且 |log2FC|≥0.25。两套同时改变校正和效应门槛，不能称“更严/更松”。 → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）|Thresholds-Legacy-vs-Robust]]
+- **legacy** — legacy = 名义 p≤0.05 且 FC≥1.5；robust = FDR≤0.05 且 |log2FC|≥0.25。两套同时改变校正和效应门槛，不能称“更严/更松”。 → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）|Thresholds-Legacy-vs-Robust]]
 - **Leiden** — Leiden 是在近邻图上做社区发现的算法；分辨率越高群越多。 → [[Leiden 聚类（Leiden Clustering）|Leiden-Clustering]]
 - **leukemia** → [[白血病 CML / AML 与 “T2” 条件（Leukemia, CML, AML and T2）|Leukemia-CML-AML-and-T2]]
 - **link prediction** — 把一部分真实边藏起来，再看模型能否把它们排在随机“非边”之前。 → [[链接预测评估（Link Prediction: held-out edges, negative sampling）|Link-Prediction-Evaluation]]
@@ -239,7 +236,7 @@
 - **min_cells** — 先删低频基因（min_cells=100），再删异常细胞；这一步让 Ccr6 等稀有 marker 掉出了主对象。 → [[过滤阈值与 min_cells=100（Filtering Thresholds, why Ccr6 was lost）|Filtering-Thresholds]]
 - **MiniLM** — 把 GO 术语的文字定义变成 384 维向量，语义相近的术语向量也相近。 → [[文本嵌入与 MiniLM（Sentence Embedding, all-MiniLM-L6-v2）|Text-Embedding-MiniLM]]
 - **mitochondria** → [[线粒体、氧化磷酸化与 ATP（Mitochondria, Oxidative Phosphorylation, ATP: OXPHOS）|Mitochondria-and-OXPHOS]]
-- **mixed network** → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]]
+- **mixed network** → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]]
 - **module** → [[功能组 G01–G07 及含义（Functional Groups G01–G07）|Functional-Groups-G01-G07]]
 - **module score** → [[标志基因与模块分数（Marker Genes, Module Scores）|Marker-Genes-and-Module-Scores]]
 - **mRNA** → [[基因、mRNA 与蛋白质（Gene / mRNA / Protein, Central Dogma）|Gene-mRNA-Protein]]
@@ -278,10 +275,10 @@
 - **p 值** → [[p 值（p-value）|P-value]]
 - **p-value** — p 值是“如果两组其实没差别，看到这么大差异的概率”，不是效应大小，也不是结论正确的概率。 → [[p 值（p-value）|P-value]]
 - **p38** → [[MAPK 级联（MAPK Cascade: ERK, p38, JNK）|MAPK-Cascade]]
-- **PAG** — PAG = 通路/注释基因列表/基因签名；PAGER 定义 PAG 之间的关系；Yue 用 super-PAG 指“把许多 PAG 聚成的功能大组”。 → [[PAG、super-PAG 与 m-type 关系（PAGER Terms: PAG, super-PAG, m-type）|PAG-Super-PAG-and-m-type]]
+- **PAG** — PAG = 通路/注释基因列表/基因签名；PAGER 定义 PAG 之间的关系；super-PAG 指“把许多 PAG 聚成的功能大组”。 → [[PAG、super-PAG 与 m-type 关系（PAGER Terms: PAG, super-PAG, m-type）|PAG-Super-PAG-and-m-type]]
 - **PAGA** → [[拟时序（Diffusion Map, DPT, PAGA）与 RNA 速度（Pseudotime vs RNA Velocity）|Pseudotime-DPT-vs-RNA-Velocity]]
 - **PAGER** → [[PAG、super-PAG 与 m-type 关系（PAGER Terms: PAG, super-PAG, m-type）|PAG-Super-PAG-and-m-type]]
-- **paper rule** → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）|Thresholds-Legacy-vs-Robust]]
+- **paper rule** → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）|Thresholds-Legacy-vs-Robust]]
 - **part_of** → [[基因本体（Gene Ontology, GO: BP / MF / CC）|Gene-Ontology]]
 - **pathway** → [[信号通路（Signalling Pathway）|Signalling-Pathway]]
 - **PC** → [[主成分分析（Principal Component Analysis, PCA）|PCA]]
@@ -310,16 +307,13 @@
 ## R
 
 - **r-type** → [[PAG、super-PAG 与 m-type 关系（PAGER Terms: PAG, super-PAG, m-type）|PAG-Super-PAG-and-m-type]]
-- **R01–R13** — 09-06 整理的 13 项修改要求编号 → [[项目时间线（Project Timeline, 09-05 … 09-30）|Project-Timeline]]
-- **Rajesh** — 独立项目（脑样本） → [[人物与各自关心的点（Who Is Who）|Who-is-who]]
 - **Reactome** → [[KEGG 通路数据库（KEGG Pathway Database）|KEGG]]
 - **redundancy** → [[术语冗余与 Jaccard 相似度（Term Redundancy, Jaccard Index）|Term-Redundancy-and-Jaccard]]
 - **refined cluster** → [[本项目的簇标签 C0…C7、C5-1 / C5-2（Cluster Labels C0-C7）|Cluster-Labels-C0-C7]]
 - **resolution** → [[Leiden 聚类（Leiden Clustering）|Leiden-Clustering]]
 - **ribosome** — 核糖体是把 mRNA 翻译成蛋白质的机器；Rpl/Rps 基因大量上调在这个项目里更像“细胞很愤怒”而非新发现。 → [[核糖体与翻译（Ribosome and Translation）|Ribosome-and-Translation]]
 - **RNA velocity** → [[拟时序（Diffusion Map, DPT, PAGA）与 RNA 速度（Pseudotime vs RNA Velocity）|Pseudotime-DPT-vs-RNA-Velocity]]
-- **Rob** — 细胞生物学合作者 → [[人物与各自关心的点（Who Is Who）|Who-is-who]]
-- **robust** → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）|Thresholds-Legacy-vs-Robust]]
+- **robust** → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）|Thresholds-Legacy-vs-Robust]]
 - **robustness** → [[敏感性分析（Sensitivity Analysis）|Sensitivity-Analysis]]
 - **ROC** → [[曲线下面积（Area Under the ROC Curve, AUC）|AUC]]
 - **Rorc** → [[转录因子（Transcription Factor, TF）|Transcription-Factor]]、[[iNKT 亚型 iNKT1 / iNKT2 / iNKT17 及其标志基因（iNKT Subsets and Markers）|iNKT-Subsets]]
@@ -386,12 +380,10 @@
 
 ## Y
 
-- **Yue** — PI，GO/KEGG 网络与 GOLDEN → [[人物与各自关心的点（Who Is Who）|Who-is-who]]
 
 ## Z
 
 - **Zbtb16** → [[转录因子（Transcription Factor, TF）|Transcription-Factor]]
-- **ZERU** — 分析者 → [[人物与各自关心的点（Who Is Who）|Who-is-who]]
 
 ## 中文
 
@@ -431,7 +423,7 @@
 - **比例** → [[细胞组成与比例（Cell Composition, Proportions）|Cell-Composition-and-Proportions]]
 - **氧化磷酸化** → [[线粒体、氧化磷酸化与 ATP（Mitochondria, Oxidative Phosphorylation, ATP: OXPHOS）|Mitochondria-and-OXPHOS]]
 - **淋巴细胞** → [[免疫系统基础（Immune System Basics）|Immune-System-Basics]]
-- **混合网络** → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network, 2026-09-30）|Mixed-GO-KEGG-Network-0930]]
+- **混合网络** → [[混合 GO/KEGG 网络分析（Mixed GO/KEGG Network）|Mixed-GO-KEGG-Network]]
 - **混样** → [[小鼠模型与混样（Mouse Model and Pooled Samples）|Mouse-Model-and-Pooled-Samples]]
 - **激活** → [[富集不等于激活（Enrichment ≠ Activation）|Enrichment-vs-Activation]]
 - **火山图** → [[火山图（Volcano Plot）|Volcano-Plot]]
@@ -474,7 +466,7 @@
 - **近邻图** → [[近邻图（Neighbour Graph, k-NN）|Neighbour-Graph]]
 - **通路** → [[信号通路（Signalling Pathway）|Signalling-Pathway]]
 - **链接预测** → [[链接预测评估（Link Prediction: held-out edges, negative sampling）|Link-Prediction-Evaluation]]
-- **阈值** → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs Robust）|Thresholds-Legacy-vs-Robust]]
+- **阈值** → [[两套筛选阈值：legacy 与 robust（Thresholds: Legacy vs robust）|Thresholds-Legacy-vs-Robust]]
 - **颗粒酶** → [[细胞毒性（Cytotoxicity: Perforin, Granzymes）|Cytotoxicity]]
 - **骨髓** → [[组织：骨髓、脾脏、胸腺（Bone Marrow, Spleen, Thymus）|Tissues-BM-Spleen-Thymus]]
 - **高变基因** → [[高变基因（Highly Variable Genes, HVG）|Highly-Variable-Genes]]

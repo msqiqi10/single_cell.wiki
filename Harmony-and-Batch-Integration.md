@@ -17,7 +17,7 @@
 ## 在本项目中
 
 - R01：已尝试 Harmony，使组织更混合，同时改变了分群和条件结构；纯技术 batch 解释未解决（`docs/audits/inkt_history_and_supervisor_requirements_20260915.md` 第 3 节表格；37 页版第 30 页 “Batch sensitivity”）。
-- 9/5 会议的 Yue 要求尝试 batch removal 并比较前后结构（会议时刻 10:14–10:18，同 H 文档）。
+- 项目尝试了 batch removal 并比较前后结构（`docs/audits/inkt_history_and_supervisor_requirements_20260915.md`）。
 - Borra et al. 2026 用 scVI 做批次整合（`docs/references/Borra_et_al_2026_GAFA_CML_NK.pdf`）；本项目没有运行 scVI/SCORPION（`iNKT_by_date/2026-09-19/README.md`）。
 
 ## 相关概念

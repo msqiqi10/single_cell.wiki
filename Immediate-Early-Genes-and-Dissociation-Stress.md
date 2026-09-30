@@ -13,17 +13,16 @@
 ## 常见误读与注意
 
 - 目前没有处理时长、批次和独立动物信息，无法区分真实环境响应与解离/处理效应（`iNKT_by_date/2026-09-25/results/README.md` 第 3 节，引 van den Brink 等 2017）。
-- 这不意味着 AP-1 结果是假的；Rob 认为 AP-1 与他们的实验认知一致。
+- 这不意味着 AP-1 结果是假的；AP-1 与既有实验认识一致。
 
 ## 在本项目中
 
-- ZERU/Yue 记录的替代解释见 `iNKT_by_date/2026-09-25/results/EXPERIMENT_CANDIDATES.md` A 节“会削弱该解释的情形”。
+- 替代解释见 `iNKT_by_date/2026-09-25/results/EXPERIMENT_CANDIDATES.md` A 节“会削弱该解释的情形”。
 - 旧 PPT 的 IEG/HSP/mitochondrial 驱动模块被高度保留（`docs/audits/inkt_pipeline_stage_by_stage_walkthrough.md` 9.4 节）。
-- 需要 Rob 提供：样本处理记录、T2 时间点（`iNKT_by_date/2026-09-25/results/README.md` 第 7 节）。
+- 判断所需的信息：样本处理记录、T2 时间点（`iNKT_by_date/2026-09-25/results/README.md` 第 7 节）。
 
 ## 相关概念
 
 - [[AP-1 转录因子复合体（AP-1: Fos/Jun family）|AP-1-Fos-Jun]] — AP-1 是由 Fos、Jun 家族二聚化形成的转录因子；本项目最扎实的富集结果之一。
 - [[热休克蛋白、分子伴侣与蛋白折叠（Heat Shock Proteins, Chaperones, Protein Folding: Hsp, Dnaj, CCT）|Heat-Shock-Proteins-and-Chaperones]] — 分子伴侣帮助新合成的蛋白折叠成正确形状；Hsp/Dnaj/CCT 是最常见的伴侣家族。
 - [[敏感性分析（Sensitivity Analysis）|Sensitivity-Analysis]] — 换一个合理的分析选择，看结论是否还在；不是新的独立验证。
-- [[未决问题与下一步（Open Questions and Next Steps）|Open-Questions-and-Next-Steps]] — 下一步汇总。
